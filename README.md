@@ -7,7 +7,7 @@
 * 🌱 Always exploring new technologies and architectures to build scalable systems.
 * 👯 I am looking to collaborate on **any project related to AI/ML**.
 * 💬 Ask me about **System Design, RAG, and other AI tools**.
-* 📄 Know about my experience: **[My Portfolio](https://smeerdev.github.io/portfolio-website/)**
+* 📄 Know about my experience: **[My Portfolio](https://smeerdev.github.io/Portfolio)**
 
 ### 📫 Let's Connect
 * I am always open to chatting about software engineering, artificial intelligence, or collaborating on interesting projects!
